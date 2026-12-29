@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -7,13 +7,14 @@
   <title>Pantry & Plate — Recipe Finder</title>
   <link rel="stylesheet" href="styles.css">
   <script src="recipes.js" defer></script>
+  <script src="photos.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="hero">
     <nav><a class="brand" href="#top" aria-label="Pantry and Plate home">P<span>·</span>P</a><span class="nav-note">A little inspiration for dinner</span></nav>
     <div class="hero-copy" id="top"><p class="eyebrow">GOOD FOOD, LESS GUESSWORK</p><h1>Find your next<br><em>favorite meal.</em></h1><p>Search what’s in your kitchen. We’ll find something lovely to make.</p></div>
-    <div class="hero-art" aria-hidden="true"><span>🥑</span><span>🍋</span><span>🍅</span></div>
+    <div class="hero-art" aria-hidden="true"><img src="photos/chickpea-bowl.jpg" alt="" width="720" height="480"><img src="photos/oat-pancakes.jpg" alt="" width="720" height="480"><img src="photos/roasted-carrots.jpg" alt="" width="720" height="480"></div>
   </header>
   <main>
     <section class="search-panel" aria-label="Find recipes">
@@ -22,6 +23,7 @@
     </section>
     <section class="results-section"><div class="section-heading"><div><p class="eyebrow">THE RECIPE BOX</p><h2>Made for your table</h2></div><p id="result-count" aria-live="polite"></p></div><div id="recipe-list" class="recipe-grid"></div><p id="empty-state" class="empty-state" hidden>No recipes found. Try another ingredient or remove a filter.</p></section>
   </main>
+  <details class="credits"><summary>Photo credits</summary><p>The photos show similar dishes, so yours may look different. Follow the ingredient list, not the picture, for allergies and diets. All are from Wikimedia Commons, cropped and made smaller.</p><ul id="credit-list"></ul></details>
   <footer><span>Pantry & Plate</span><span>Simple ingredients. Good company.</span></footer>
 </body>
 </html>
